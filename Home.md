@@ -6,5 +6,4 @@ We collected many medical thesis and extract the important key word of each thes
 
 
 member:
-        Yuxi Mao    
-Sijia Liu                    
+Yuxi Mao    Sijia Liu                    
